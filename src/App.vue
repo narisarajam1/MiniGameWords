@@ -346,10 +346,10 @@ const showmodal = () => {
           </svg>
         </label>
         <audio controls class="hidden" ref="musicPlayer" loop>
-          <source src="/audio/GameMusic.mp3" type="audio/mp3" />
+          <source src="../public/Audio/GameMusic.mp3" type="audio/mp3" />
           <p>
             Your browser doesn't support this audio file. Here is a
-            <a href="/audio/GameMusic.mp3">link to the audio</a>
+            <a href="../public/Audio/GameMusic.mp3">link to the audio</a>
             instead.
           </p>
         </audio>
